@@ -1,0 +1,61 @@
+//- Mixins
+mixin p(did,vid,chid,chsrc)
+	div(id=did)&attributes(attributes)
+		video(id=vid, autoplay).video
+			source(id=chid, src=chsrc)
+mixin pc(did,vid,cid,chid,chsrc)
+	div(id=did)&attributes(attributes)
+		video(id=vid, autoplay).video
+			source(id=chid, src=chsrc)
+		canvas(id=cid)
+mixin p2(did,vid,chid,chsrc)
+	div(id=did).a08d2.a08q1v3.player
+		video(id=vid, autoplay, loop)
+			source(id=chid, src=chsrc)
+//- End of Mixins
+html
+	head
+		title!= title
+		link(rel="shortcut icon", href="img/av_favicon16x16.png")
+		style(type="text/css").
+			html {overflow:hidden;}
+			* {margin: 0px; padding: 0px; cursor:none;display: inline-block;}
+			.rojo {background: red;}
+			.azul {background: azul;}
+			.negro{background: black;}
+			.trape {transform:rotateX(0deg) scaleX(1) translate3D(0px,0px,0px);}
+			.malla{
+				background-color: white;
+				background-image: 
+					linear-gradient( black 5%, transparent 5%, transparent),
+					linear-gradient(90deg, black 5%, transparent 5%, transparent);
+				background-size: 25px 25px;
+			}
+			.1200p {
+				width: 1920px !important;
+				height: 1200px !important;
+				position: absolute;
+			}
+			.malla{
+				background-color: white;
+				background-image: 
+					linear-gradient( black 5%, transparent 5%, transparent),
+					linear-gradient(90deg, black 5%, transparent 5%, transparent);
+				background-size: 25px 25px;
+			}
+			.a1e1{
+				transform: translate3D(0px,0px,0px) scale3D(1,1,1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skewX(0deg) skewY(0deg);
+				transform-origin: 0px 0px 0px;
+			}
+			.a1e2{
+				transform: translate3D(0px,0px,0px) scale3D(1,1,1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skewX(0deg) skewY(0deg);
+				transform-origin: 0px 0px 0px;
+			}
+		script(src="socket.io/socket.io.js")
+		script.
+			var socket = io('http://localhost:12100/avp');
+		script(src='js/avp.js')
+		script(src='js/calibra.js')
+	body.negro
+		div#pbg1.1200p.azul
+		div#pbg2.1200p.rojo

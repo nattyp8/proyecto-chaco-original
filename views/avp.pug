@@ -1,0 +1,74 @@
+//- Mixins
+mixin virtualDisplay(divID,videoID,channelID,channelSource)
+	div(id=divID)&attributes(attributes)
+		video(id=videoID, autoplay, preload=none)
+			source(id=channelID, src=channelSource)
+mixin virtualDisplay_canvas(divID,videoID,canvasID,channelID,channelSource)
+	div(id=divID)&attributes(attributes)
+		video(id=videoID, autoplay, preload=none)
+			source(id=channelID, src=channelSource)
+		canvas(id=canvasID)
+mixin virtualDisplay_looped(divID,videoID,channelID,channelSource)
+	div(id=divID)&attributes(attributes)
+		video(id=videoID, autoplay, preload=none, loop=true)
+			source(id=channelID, src=channelSource)
+mixin virtualDisplay_controls(divID,videoID,channelID,channelSource)
+	div(id=divID)&attributes(attributes)
+		video(id=videoID, autoplay, preload=none, controls=true)
+			source(id=channelID, src=channelSource)
+//- End of Mixins
+html
+	head
+		title!= title
+		//link(rel="shortcut icon", href="img/av_favicon16x16.png")
+		style(type="text/css").
+			html {overflow:hidden;}
+			* {margin: 0px; padding: 0px; cursor:none;}
+			.rojo {background: red;}
+			.azul {background: blue;}
+			.negro{background: black;}
+			.trape {transform:rotateX(0deg) scaleX(1) translate3D(0px,0px,0px);}
+			.malla{
+				background-color: white;
+				background-image: 
+					linear-gradient( black 5%, transparent 5%, transparent),
+					linear-gradient(90deg, black 5%, transparent 5%, transparent);
+				background-size: 25px 25px;
+			}
+			.size_1200p {
+				width: 1920px !important;
+				height: 1200px !important;
+			}
+			.a1e1{
+				display: inline-block;
+				position: absolute;
+				top: 0px;
+				left: 0px;
+				transform: translate3D(0px,0px,0px) scale3D(1,1,1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skewX(0deg) skewY(0deg);
+				perspective-origin: 50% 50%;
+			}
+			.a1e2{
+				display: inline-block;
+				position: absolute;
+				top: 0px;
+				left: 1920px;
+				transform: translate3D(0px,0px,0px) scale3D(1,1,1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skewX(0deg) skewY(0deg);
+				perspective-origin: 50% 50%;
+			}
+		script(type="text/javascript" src="js/jquery-3.3.1.min.js")
+		script(type="text/javascript" src="js/jquery-ui.min.js")
+		script(type="text/javascript" src="socket.io/socket.io.js")
+		script.
+			var avsocket = io('/avsocket');
+			var ServerConfig = !{JSON.stringify(conf)};
+			//console.log(ServerConfig.logToConsole);
+			var MyIP = '#{clientIP}';
+			if (MyIP.substr(0, 7) == "::ffff:") {
+			  MyIP = MyIP.substr(7)
+			}
+			var serverIPs = !{JSON.stringify(serverIP)};
+		//script(type="text/javascript" src="/js/calibra.js")
+		script(type="text/javascript" src="/js/avcc.js")
+	body.negro
+		+virtualDisplay_looped("vDisplay1", "content"+1, "1", "http://localhost:12100/media/pr01_a.mp4").a1e1
+		+virtualDisplay_looped("vDisplay2", "content"+2, "2", "http://localhost:12100/media/pr01_b.mp4").a1e2

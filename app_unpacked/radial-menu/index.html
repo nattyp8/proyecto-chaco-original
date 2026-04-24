@@ -1,0 +1,187 @@
+<html lang="en" class="">
+  <head>
+    <style class="cp-pen-styles">
+      html {
+      height: 100%; 
+      font-family: 'Montserrat', sans-serif; 
+    }
+    body { 
+      height: 100%; 
+      margin: 0px; 
+      padding:0px;  
+      background-color: black; 
+    }
+    span::before { content:"+"; }
+
+    .appContainer{
+      margin: 0px;
+      padding: 0px;
+      width: 3707px;
+      height: 1200px;
+      left: 0px;
+      bottom: 0px;
+      positon: absolute;
+      background-color: #674172; 
+    }
+    .interactionZone {
+      position: absolute;
+      margin: 0px;
+      padding: 0px;
+      left: 10%;
+      bottom: 10%;
+      width: 80vw;
+    }
+
+    .container.active div.button span::before { content:"-"; }
+
+    div.container { 
+      padding-left: 100px;
+      padding-right: 100px;
+      padding-bottom:10px; 
+      width:200px; 
+      height:200px; 
+      position: relative;
+      display: inline-block;
+      margin: 0 auto; top:20%; 
+    }
+
+    .container > a { 
+      text-shadow: 0px 0px 5px #222222; 
+      color:#674172; 
+      text-decoration: none; 
+    }
+
+    div.button { 
+      text-align: center; 
+      vertical-align: middle; 
+      display: table-cell; 
+      font-weight: 400; 
+      font-size: 38px; 
+      color:#674172; b
+      ox-shadow: 0px 0px 13px #222222; 
+      z-index: 100; 
+      width:200px; 
+      height: 200px; 
+      background-color: #2C3E50;  
+      position:relative;  
+      border-radius:50%; 
+    }
+
+    li { 
+      padding: 0px; 
+      margin-left: 5px; 
+      width:90px; 
+      height: 90px; 
+      box-shadow: 0px 0px 13px #222222;
+      opacity:0; 
+      text-align: center; 
+      list-style-type: none; 
+      visibility:hidden; 
+      border-radius: 50%; 
+      position: absolute; 
+      transition: all 1s ease; /*transition-delay:0.5s;*/ 
+      overflow: hidden;
+    }
+
+    li a { 
+      position: absolute; 
+      padding: 1em; 
+      display: table; 
+      margin: auto; 
+      left: 0; 
+      top: 0; h
+      eight: auto; 
+      right: 0; 
+      bottom: 0; 
+      color: #ECECEC; 
+      text-decoration: none; 
+    }
+
+    ul { 
+      list-style-type: none; 
+      text-decoration: none; 
+      left: -80px; 
+      width:500px; 
+      height:200px; 
+      top:-120px; 
+      position: absolute;  
+      transition: top 0.2s ease; 
+      transition-delay:0.5s;
+    }
+
+    .sub1  { transform: rotate(calc( (360deg/12)*2 - 15deg) ); background-color:#F27935; transition-delay: 0.5s }   
+    .sub2  { transform: rotate(calc( (360deg/12)*3 - 0deg) ); background-color:#16A085; transition-delay: .1s }    
+    .sub3  { transform: rotate(calc( (360deg/12)*3) ); background-color:#336E7B; transition-delay: .15s }    
+    .sub4  { transform: rotate(calc( (360deg/12)*4) ); background-color:#D64541; transition-delay: .2s }    
+    .sub5  { transform: rotate(calc( (360deg/12)*5) ); background-color:#F27935; transition-delay: .25s }   
+    .sub6  { transform: rotate(calc( (360deg/12)*6) ); background-color:#16A085; transition-delay: .3s }   
+    .sub7  { transform: rotate(calc( (360deg/12)*7) ); background-color:#336E7B; transition-delay: .35s }   
+    .sub8  { transform: rotate(calc( (360deg/12)*8) ); background-color:#D64541; transition-delay: .4s }   
+    .sub9  { transform: rotate(calc( (360deg/12)*10) ); background-color:#F27935; transition-delay: .45s }   
+    .sub10 { transform: rotate(calc( (360deg/12)*11) ); background-color:#16A085; transition-delay: .5s }  
+    .sub11 { transform: rotate(calc( (360deg/12)*12) ); background-color:#336E7B; transition-delay: .55s }  
+    .sub12 { transform: rotate(calc( (360deg/12)*1 - 30deg) ); background-color:#D64541; transition-delay: .6s }
+    .sub1 > a { transform: rotate(calc( (360deg/12)*-2 + 15deg) ); }
+    .sub2 > a { transform: rotate(calc( (360deg/12)*-3 + 0deg) ); }
+    .sub3 > a { transform: rotate(calc( (360deg/12)*-3) ); }
+    .sub4 > a { transform: rotate(calc( (360deg/12)*-4) ); }
+    .sub5 > a { transform: rotate(calc( (360deg/12)*-5) ); }
+    .sub6 > a { transform: rotate(-150deg); }
+    .sub7 > a { transform: rotate(-180deg); }
+    .sub8 > a { transform: rotate(-210deg); }
+    .sub9 > a { transform: rotate(calc( (360deg/12)*-10) ); }
+    .sub10 > a { transform: rotate(calc( (360deg/12)*-11) ); }
+    .sub11 > a { transform: rotate(calc( (360deg/12)*-12) ); }
+    .sub12 > a { transform: rotate(calc( (360deg/12)*-1 + 30deg) ); }  
+
+    div.container.active li { 
+      -moz-transform-origin:200% 200%; 
+      -webkit-transform-origin:200% 200%; 
+      transform-origin:200% 200%; 
+      visibility:visible; 
+      opacity:1; 
+      transition: all 1s ease; 
+    }
+
+    li:hover { background-color: #fff; }
+
+    div.container.active  ul { top:-70px; transition: top 1s ease; } }</style>
+  </head>
+  <body>
+    <div id="app" class="appContainer">
+      <div id="callToAction" class="interactionZone">
+        <div class="container uno">
+          <a href="#"><div class="button"><span></span></div></a>
+          <ul class="drop-menu">
+            <li class="sub9"><a href="">Sub Menu a las 9</a></li>
+            <li class="sub10"><a href="">Sub Menu a las 10 </a></li>
+            <li class="sub11"><a href="">Sub Menu a las 11</a></li>
+          </ul>
+        </div>
+        <div class="container dos">
+          <a href="#"><div class="button"><span></span></div></a>
+          <ul class="drop-menu">
+            <li class="sub12"><a href="">Sub Menu a las 12</a></li>
+            <li class="sub1"><a href="">Sub Menu a las 1</a></li>
+            <li class="sub2"><a href="">Sub Menu a las 2</a></li>
+          </ul>
+        </div>
+        <div class="container tres">
+        <a href="#"><div class="button"><span></span></div></a>
+          <ul class="drop-menu">
+            <li class="sub3"><a href="">Sub Menu a las 3</a></li>
+            <li class="sub4"><a href="">Sub Menu a las 4</a></li>
+            <li class="sub5"><a href="">Sub Menu a las 5</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="jquery.min.js"></script>
+    <script id="rendered-js">
+      $('.container').on('touchstart', function () {
+        $(this).toggleClass('active');
+      });
+    </script>
+  </body>
+</html>

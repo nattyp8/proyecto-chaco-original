@@ -1,0 +1,1460 @@
+{
+  "created": "2019-10-28T11:19:36+01:00",
+  "2019-10-28T11:19:36+01:00": {
+    "timestamp": "2019-10-28T11:19:36+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-28T11:19:37+01:00": {
+    "timestamp": "2019-10-28T11:19:37+01:00",
+    "section": "uncaughtException",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Excepción no controlada: Error: listen EADDRINUSE: address already in use :::12100"
+  },
+  "2019-10-28T11:19:39+01:00": {
+    "timestamp": "2019-10-28T11:19:39+01:00",
+    "section": {
+      "addresses": [
+        "172.26.0.120",
+        "fe80::6cc9:63f9:b860:98d7"
+      ],
+      "name": "-AV2GO",
+      "fqdn": "-AV2GO._avcore._tcp.local",
+      "host": "-AV2GO",
+      "referer": {
+        "address": "172.26.0.158",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 215
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-28T11:20:20+01:00": {
+    "timestamp": "2019-10-28T11:20:20+01:00",
+    "section": {
+      "addresses": [
+        "172.26.0.120",
+        "fe80::6cc9:63f9:b860:98d7"
+      ],
+      "name": "-AV2GO",
+      "fqdn": "-AV2GO._avcore._tcp.local",
+      "host": "-AV2GO",
+      "referer": {
+        "address": "172.26.0.158",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 215
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-28T11:20:21+01:00": {
+    "timestamp": "2019-10-28T11:20:21+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "172.26.0.136"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "172.26.0.136",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-29T14:27:30+01:00": {
+    "timestamp": "2019-10-29T14:27:30+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-29T14:27:31+01:00": {
+    "timestamp": "2019-10-29T14:27:31+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "172.26.0.136"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "192.168.137.1",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-29T14:42:28+01:00": {
+    "timestamp": "2019-10-29T14:42:28+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-29T14:42:29+01:00": {
+    "timestamp": "2019-10-29T14:42:29+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-29T14:42:30+01:00": {
+    "timestamp": "2019-10-29T14:42:30+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "172.26.0.136"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "192.168.137.1",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-29T14:44:39+01:00": {
+    "timestamp": "2019-10-29T14:44:39+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-29T14:44:40+01:00": {
+    "timestamp": "2019-10-29T14:44:40+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-29T14:44:41+01:00": {
+    "timestamp": "2019-10-29T14:44:41+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "172.26.0.136"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "192.168.137.1",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-29T14:44:44+01:00": {
+    "timestamp": "2019-10-29T14:44:44+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-29T14:44:45+01:00": {
+    "timestamp": "2019-10-29T14:44:45+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "172.26.0.136"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "192.168.137.1",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-29T14:44:56+01:00": {
+    "timestamp": "2019-10-29T14:44:56+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-29T14:44:57+01:00": {
+    "timestamp": "2019-10-29T14:44:57+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "172.26.0.136"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "192.168.137.1",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T10:52:01+01:00": {
+    "timestamp": "2019-10-30T10:52:01+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T10:52:02+01:00": {
+    "timestamp": "2019-10-30T10:52:02+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T10:56:43+01:00": {
+    "timestamp": "2019-10-30T10:56:43+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T10:56:44+01:00": {
+    "timestamp": "2019-10-30T10:56:44+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T11:21:15+01:00": {
+    "timestamp": "2019-10-30T11:21:15+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T11:21:16+01:00": {
+    "timestamp": "2019-10-30T11:21:16+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.1.24",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T11:24:40+01:00": {
+    "timestamp": "2019-10-30T11:24:40+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-30T11:24:41+01:00": {
+    "timestamp": "2019-10-30T11:24:41+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T11:24:42+01:00": {
+    "timestamp": "2019-10-30T11:24:42+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T11:37:35+01:00": {
+    "timestamp": "2019-10-30T11:37:35+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-30T11:37:36+01:00": {
+    "timestamp": "2019-10-30T11:37:36+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T11:37:37+01:00": {
+    "timestamp": "2019-10-30T11:37:37+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T11:38:17+01:00": {
+    "timestamp": "2019-10-30T11:38:17+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T11:38:18+01:00": {
+    "timestamp": "2019-10-30T11:38:18+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.1.24",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:36:21+01:00": {
+    "timestamp": "2019-10-30T12:36:21+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-30T12:36:22+01:00": {
+    "timestamp": "2019-10-30T12:36:22+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T12:36:23+01:00": {
+    "timestamp": "2019-10-30T12:36:23+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:37:22+01:00": {
+    "timestamp": "2019-10-30T12:37:22+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T12:37:23+01:00": {
+    "timestamp": "2019-10-30T12:37:23+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:39:00+01:00": {
+    "timestamp": "2019-10-30T12:39:00+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-30T12:39:01+01:00": {
+    "timestamp": "2019-10-30T12:39:01+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T12:39:02+01:00": {
+    "timestamp": "2019-10-30T12:39:02+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.1.24",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:41:47+01:00": {
+    "timestamp": "2019-10-30T12:41:47+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T12:41:48+01:00": {
+    "timestamp": "2019-10-30T12:41:48+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:42:43+01:00": {
+    "timestamp": "2019-10-30T12:42:43+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T12:42:44+01:00": {
+    "timestamp": "2019-10-30T12:42:44+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:42:58+01:00": {
+    "timestamp": "2019-10-30T12:42:58+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T12:42:59+01:00": {
+    "timestamp": "2019-10-30T12:42:59+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:43:09+01:00": {
+    "timestamp": "2019-10-30T12:43:09+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T12:43:10+01:00": {
+    "timestamp": "2019-10-30T12:43:10+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.1.24",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:44:31+01:00": {
+    "timestamp": "2019-10-30T12:44:31+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-30T12:44:32+01:00": {
+    "timestamp": "2019-10-30T12:44:32+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-30T12:44:41+01:00": {
+    "timestamp": "2019-10-30T12:44:41+01:00",
+    "section": "BOOT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "AVCore 5.3.0. Escuchando en el puerto 12100. Contenido en D:\\CI Gran Chaco\\Contenido\\IN04\\..\\media"
+  },
+  "2019-10-30T12:44:42+01:00": {
+    "timestamp": "2019-10-30T12:44:42+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-31T10:52:37+01:00": {
+    "timestamp": "2019-10-31T10:52:37+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-31T10:52:38+01:00": {
+    "timestamp": "2019-10-31T10:52:38+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-31T10:55:59+01:00": {
+    "timestamp": "2019-10-31T10:55:59+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-31T10:56:00+01:00": {
+    "timestamp": "2019-10-31T10:56:00+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  },
+  "2019-10-31T10:56:55+01:00": {
+    "timestamp": "2019-10-31T10:56:55+01:00",
+    "section": "DEFAULT",
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "UDP Server listening on 0.0.0.0:12102"
+  },
+  "2019-10-31T10:56:56+01:00": {
+    "timestamp": "2019-10-31T10:56:56+01:00",
+    "section": {
+      "addresses": [
+        "fe80::b95e:4f3a:c25a:4f56",
+        "169.254.79.86",
+        "fe80::d96b:31d3:364d:1ffc",
+        "169.254.31.252",
+        "fe80::a175:6f5d:afdc:39b1",
+        "192.168.137.1",
+        "fe80::4888:a8cc:4b61:d619",
+        "192.168.241.186",
+        "fe80::8c31:b2bb:85e5:a6b4",
+        "10.255.11.251",
+        "fe80::29ff:3fba:7b9d:e628",
+        "172.20.4.77",
+        "fca2:363b:c7a9:3749:957e::1",
+        "fe80::9084:a1c8:7081:e5be",
+        "172.30.10.224",
+        "fe80::24ae:20e6:ea48:4a8",
+        "10.1.255.186",
+        "fe80::b5d6:812e:3409:5593",
+        "10.1.1.24"
+      ],
+      "name": "EGB-MSI",
+      "fqdn": "EGB-MSI._avcore._tcp.local",
+      "host": "EGB-MSI",
+      "referer": {
+        "address": "10.1.255.186",
+        "family": "IPv4",
+        "port": 5353,
+        "size": 780
+      },
+      "port": 12000,
+      "type": "avcore",
+      "protocol": "tcp",
+      "subtypes": [],
+      "rawTxt": {
+        "type": "Buffer",
+        "data": [
+          0
+        ]
+      },
+      "txt": {}
+    },
+    "debuglvl": 3,
+    "errorlevel": "INFO",
+    "loggedData": "Found an AVCORE server:"
+  }
+}

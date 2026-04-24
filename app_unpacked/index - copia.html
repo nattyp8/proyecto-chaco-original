@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+    
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	   
+       <link type="text/css" href="css/main.css" rel="stylesheet" media="screen" />  
+       <script type="text/javascript" src="js/jquery.js"></script>
+       <script type="text/javascript" src="js/funciones.js"></script>
+
+    
+
+    </head>
+    <body>
+  <div id="fundido" onclick="tactil()">
+    <h3 style="color: white; top: 30%; position: absolute;">ESCENARIOS CLIMÁTICOS DEL CHACO PARAGUAYO</h3>
+    <div style="background-color: blue">
+      <div id="preloader">
+  <div id="loader"></div>
+</div>
+    </div>
+  </div>
+  <div id="contenido" class="contenido">
+    <div id="intro">
+
+            <img id="img_gc" onclick="$('#img_gc').fadeOut(); $('#img_sud').fadeIn()" src="/css/mapas/granchaco.png" style="width: 100%; height: 100%; position: absolute;">
+      <div id="img_sud" style="width: 100%; height: 100%; position: absolute;"  onclick="$('#img_sud').fadeOut(); $('#img_gc').fadeIn()" >
+      <img src="/css/mapas/sudamerica.png" style="width: 100%; height: 100%; position: absolute;">
+      <div id="pulse-wrapper" style="position: absolute; left: 10%; opacity: 0.4">
+          <div id="pulse">
+              <span></span> <!-- Wave 1 -->
+              <span></span> <!-- Wave 2 -->
+          </div>
+      </div> 
+        </div>
+    </div>
+    <div class="comparativa" id="temp_media">
+      <img id="2031" src="/css/mapas/tm_2031.png" class="imagen">
+      <img id="2021" src="/css/mapas/tm_2021.png" class="imagen" style="opacity: 0">
+      <img id="2011" src="/css/mapas/tm_2011.png" class="imagen" style="opacity: 0">
+    </div>
+    <div id="EventosExtremos" class="compare-images__wrapper" style="display:none; z-index: 5">
+        <div class="compare-images__slider">
+
+            <input type="range" min="0" max="100" value="50" style="opacity:0" id="js-slider" class="compare-images__input" oninput="moveDivisor()">
+
+            <div class="compare-images__body compare-images__img--first">
+      
+                <div id="js-divisor" class="compare-images__divisor compare-images__img--second">
+                    <div class="compare-images__handler"></div>
+                </div>      
+            </div>
+
+        </div>
+    </div>
+    <div id="vul_gc" style="width: 100%; height: 100%; background-color: blue; display: none">
+      <img src="/css/contenido/ej_vulnerabilidad.jpg" style="width: 100%; height: 100%;">
+    </div>  
+  </div>
+
+    <div class="menu">
+      <div id="texto" class="texto_info">
+          <div id="texto_intro" style="width: 100%; height: 100%; position: absolute;">
+            <img id="cab_intro" class="cab" src="/css/contenido/p_intro.png" >
+            <!--<p class="texto">TEXTO INTRODUCTORIO: En esta pantalla el visitante podrá tomar conciencia sobre el Cambio Climático y el Calentamiento Global, consecuencias de la perdida de vegetación desmedida. Se presenta una media de la temperatura histórica (1961-1990) y unas proyecciones de la actualidad hasta los próximos 40 años, segmentado por décadas, donde se denota un aumento progresivo y significante, en un ecosistema ya de por sí muy cálido. </p>
+            <br>
+            <br>
+            <br>
+            <p class="texto">INSTRUCCIONES DE USO: Toca el icono de menú en la parte superior de la pantalla para desplegar el menú....</p>-->
+          </div>
+          <div id="texto_tm" style="width:100%; height:100%; position: absolute">
+
+            <img id="cab_temp" class="cab" src="/css/contenido/temp_media.png" >
+            <p id="texto_2031" class="texto">En la década 2031-2040 se observa el mayor incremento de temperatura. El área que supera el umbral de 1°C abarca casi todo el Gran Chaco. Las provincias que no superan ese umbral son Jujuy, Salta y Tucumán, que se encuentran ligeramente por debajo del promedio.  </p>
+
+            <p id="texto_2021" class="texto" style="opacity: 1">Para la década 2021-2030 se observa que el incremento de la temperatura media es un poco más pronunciado, superando más de 1°C en la zona que abarca el oeste y sur del Gran Chaco, que corresponde a los departamentos de Presidente Hayes, Alto Paraguay y Santa Cruz, así como en las provincias de Córdoba, Formosa y Santa Fe.  </p>
+
+            <p id="texto_2011" class="texto" style="opacity: 1">En el escenario de la temperatura media, se observa que la temperatura se va incrementando, esto se puede observar en la década del 2011-2020, en donde la temperatura se incrementa en casi todo el Gran Chaco alrededor de 1°C.  Se observa el mapa medio para la década 2011-2020 y su anomalía con respecto a la normal 1961-1990, donde claramente se observa que el incremento es en todo el Gran Chaco y alcanza casi 1°C</p>
+
+            <div id="pulse-wrapper" class="truqui" style="position: absolute;left: -32%;top: -28%;opacity: 0.2;">
+                <div id="pulse">
+                    <span></span> <!-- Wave 1 -->
+                    <span></span> <!-- Wave 2 -->
+                </div>
+            </div>
+            <input type="range" min="0" max="2" value="0" step="0.01" class="slider_prueba" id="slider" oninput="barra()">
+            <img id="btn_atm" onclick="boton_atm()" src="/css/contenido/atm_btn.png" class="t_btn">
+            <img id="btn_atm" onclick="boton_tm()" src="/css/contenido/tm_btn.png" class="t_btn">
+            <img id="btn_info" onclick="bo()" src="/css/contenido/info_btn.png" class="t_btn">
+ 
+          </div>
+            
+          <div id="texto_ee" style="width:100%; height:100%; position: absolute; display: none">
+          <img id="cab_ee" class="cab" src="/css/contenido/eventos.png" >
+            <h5 class="texto"> TOCA LA IMAGEN PARA VER LAS SEQUÍAS E INUNDACIONES</h5>
+            <p class="texto">La figura izquierda representa los departamentos y provincias del Gran Chaco más expuestas a los años calientes combinados con el déficit de precipitación, donde resalta que los departamentos de Alto Paraguay, Tarija y Córdoba muestran un escenario más desfavorable.  En la figura derecha ilustran los eventos extremos definidos como exceso de precipitación estimados por departamentos y provincias, donde claramente se observa que Tarija y Boquerón son los que muestran un escenario de mayor exposición a exceso de precipitación.  Como se pudo observar en los mapas de exposición, en ambos casos el departamento de Tarija es impactado por déficit y excesos de precipitación, esto denota la gran variabilidad que se presenta en dicho departamento para los escenarios futuros.  En cuanto a temperaturas extremas elevadas y sequías extremas vemos que los eventos son más generalizados para toda la región, con números más frecuentes en el área suroeste de la región  </p></div>
+          <div id="texto_vgc" style="width:100%; height:100%; position: absolute; display: none">
+            <img id="cab_temp" class="cab" src="/css/contenido/vgc.png" style="width: 187px; height: 102.625px;" >            
+            <p class="texto">Para la identificación de la vulnerabilidad a nivel regional, se consideró la definición del IPCC 2001, la cual menciona que la vulnerabilidad es función de la variación a la que un sistema está expuesto, de su sensibilidad y de su capacidad de adaptación.</p>
+            <br>
+            <br>
+            <button>VULNERABILIDAD</button>
+            <button> 2011-2020 </button>
+            <button> 2021-2030 </button>
+            <button> 2031-2040 </button>
+          </div>
+      
+      </div>
+       
+      <div id="menu" class="menupp">
+        <div id="cerrar" style="width: 10%; height: 10%; float: left;">
+          <div id="linea" class="container" onclick="animacerrar()">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+
+        </div>
+        <div style=" position: relative;">
+          <div class="botonmenu" onclick="boton_t()">
+            <svg class="svg_menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.43 57.54">
+              <defs>
+                <style>.cls-1{fill:#fed090;}.cls-2{fill:#3e3f3d;}</style>
+              </defs>
+              <title>Recurso 4</title>
+              <g id="Capa_2" data-name="Capa 2">
+                <g id="botones"><path class="cls-1" d="M15.94,0a6.89,6.89,0,0,0-4.58,1.6C8.64,4,5.32,6.1,4.62,9.69c-.65,3.3.25,6.67,1,9.94s1.32,6.48,1.76,9.76a11.42,11.42,0,0,1-.34,6C5.45,39.1.45,40.9,0,44.85A7.56,7.56,0,0,0,1.08,49a20.68,20.68,0,0,0,5.65,6.81,7.63,7.63,0,0,0,3.2,1.64,5,5,0,0,0,.9.08,9.1,9.1,0,0,0,4.36-1.43,37.92,37.92,0,0,0,9-7.62c2.84-3.13,5.48-6.63,6.56-10.71a32,32,0,0,0,.69-8.25,50.7,50.7,0,0,0-.35-7C30,15.1,26.32,8.25,21.62,2.38A7.79,7.79,0,0,0,15.94,0"/>
+                  <path class="cls-2" d="M22.56,15.6,14.48,42.92a1.93,1.93,0,0,1-1.95,1.57,1.89,1.89,0,0,1-1.91-1.91,2.38,2.38,0,0,1,.15-.71l8-27.32a1.87,1.87,0,0,1,2-1.5A1.83,1.83,0,0,1,22.68,15a2.06,2.06,0,0,1-.11.64"/>
+                </g>
+              </g>
+            </svg>
+            <p class="text_menu">TEMPERATURA</p>
+          </div>
+          <br>
+          <div class="botonmenu" onclick="boton_ee()">
+            <svg class="svg_menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.43 57.54">
+              <defs>
+                <style>.cls-1{fill:#fed090;}.cls-2{fill:#3e3f3d;}</style>
+              </defs>
+              <title>Recurso 4</title>
+              <g id="Capa_2" data-name="Capa 2">
+                <g id="botones"><path class="cls-1" d="M15.94,0a6.89,6.89,0,0,0-4.58,1.6C8.64,4,5.32,6.1,4.62,9.69c-.65,3.3.25,6.67,1,9.94s1.32,6.48,1.76,9.76a11.42,11.42,0,0,1-.34,6C5.45,39.1.45,40.9,0,44.85A7.56,7.56,0,0,0,1.08,49a20.68,20.68,0,0,0,5.65,6.81,7.63,7.63,0,0,0,3.2,1.64,5,5,0,0,0,.9.08,9.1,9.1,0,0,0,4.36-1.43,37.92,37.92,0,0,0,9-7.62c2.84-3.13,5.48-6.63,6.56-10.71a32,32,0,0,0,.69-8.25,50.7,50.7,0,0,0-.35-7C30,15.1,26.32,8.25,21.62,2.38A7.79,7.79,0,0,0,15.94,0"/>
+                  <path class="cls-2" d="M22.56,15.6,14.48,42.92a1.93,1.93,0,0,1-1.95,1.57,1.89,1.89,0,0,1-1.91-1.91,2.38,2.38,0,0,1,.15-.71l8-27.32a1.87,1.87,0,0,1,2-1.5A1.83,1.83,0,0,1,22.68,15a2.06,2.06,0,0,1-.11.64"/>
+                </g>
+              </g>
+            </svg>
+            <p class="text_menu">EVENTOS EXTREMOS</p>
+          </div>
+          <br>
+          <div class="botonmenu" onclick="boton_vgc()">
+            <svg class="svg_menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.43 57.54">
+              <defs>
+                <style>.cls-1{fill:#fed090;}.cls-2{fill:#3e3f3d;}</style>
+              </defs>
+              <title>Recurso 4</title>
+              <g id="Capa_2" data-name="Capa 2">
+                <g id="botones"><path class="cls-1" d="M15.94,0a6.89,6.89,0,0,0-4.58,1.6C8.64,4,5.32,6.1,4.62,9.69c-.65,3.3.25,6.67,1,9.94s1.32,6.48,1.76,9.76a11.42,11.42,0,0,1-.34,6C5.45,39.1.45,40.9,0,44.85A7.56,7.56,0,0,0,1.08,49a20.68,20.68,0,0,0,5.65,6.81,7.63,7.63,0,0,0,3.2,1.64,5,5,0,0,0,.9.08,9.1,9.1,0,0,0,4.36-1.43,37.92,37.92,0,0,0,9-7.62c2.84-3.13,5.48-6.63,6.56-10.71a32,32,0,0,0,.69-8.25,50.7,50.7,0,0,0-.35-7C30,15.1,26.32,8.25,21.62,2.38A7.79,7.79,0,0,0,15.94,0"/>
+                  <path class="cls-2" d="M22.56,15.6,14.48,42.92a1.93,1.93,0,0,1-1.95,1.57,1.89,1.89,0,0,1-1.91-1.91,2.38,2.38,0,0,1,.15-.71l8-27.32a1.87,1.87,0,0,1,2-1.5A1.83,1.83,0,0,1,22.68,15a2.06,2.06,0,0,1-.11.64"/>
+                </g>
+              </g>
+            </svg>
+            <p class="text_menu">VULNERABILIDAD GRAN CHACO</p>
+          </div>
+          <br>
+          <div class="botonmenu" >
+            <svg class="svg_menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.43 57.54">
+              <defs>
+                <style>.cls-1{fill:#fed090;}.cls-2{fill:#3e3f3d;}</style>
+              </defs>
+              <title>Recurso 4</title>
+              <g id="Capa_2" data-name="Capa 2">
+                <g id="botones"><path class="cls-1" d="M15.94,0a6.89,6.89,0,0,0-4.58,1.6C8.64,4,5.32,6.1,4.62,9.69c-.65,3.3.25,6.67,1,9.94s1.32,6.48,1.76,9.76a11.42,11.42,0,0,1-.34,6C5.45,39.1.45,40.9,0,44.85A7.56,7.56,0,0,0,1.08,49a20.68,20.68,0,0,0,5.65,6.81,7.63,7.63,0,0,0,3.2,1.64,5,5,0,0,0,.9.08,9.1,9.1,0,0,0,4.36-1.43,37.92,37.92,0,0,0,9-7.62c2.84-3.13,5.48-6.63,6.56-10.71a32,32,0,0,0,.69-8.25,50.7,50.7,0,0,0-.35-7C30,15.1,26.32,8.25,21.62,2.38A7.79,7.79,0,0,0,15.94,0"/>
+                  <path class="cls-2" d="M22.56,15.6,14.48,42.92a1.93,1.93,0,0,1-1.95,1.57,1.89,1.89,0,0,1-1.91-1.91,2.38,2.38,0,0,1,.15-.71l8-27.32a1.87,1.87,0,0,1,2-1.5A1.83,1.83,0,0,1,22.68,15a2.06,2.06,0,0,1-.11.64"/>
+                </g>
+              </g>
+            </svg>
+            <p class="text_menu">VULNERABILIDAD CHACO PARAGUAYO</p>
+          </div>
+          <br>
+          <div class="botonmenu" onclick="boton_intro()">
+            <svg class="svg_menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.43 57.54">
+              <defs>
+                <style>.cls-1{fill:#fed090;}.cls-2{fill:#3e3f3d;}</style>
+              </defs>
+              <title>Recurso 4</title>
+              <g id="Capa_2" data-name="Capa 2">
+                <g id="botones"><path class="cls-1" d="M15.94,0a6.89,6.89,0,0,0-4.58,1.6C8.64,4,5.32,6.1,4.62,9.69c-.65,3.3.25,6.67,1,9.94s1.32,6.48,1.76,9.76a11.42,11.42,0,0,1-.34,6C5.45,39.1.45,40.9,0,44.85A7.56,7.56,0,0,0,1.08,49a20.68,20.68,0,0,0,5.65,6.81,7.63,7.63,0,0,0,3.2,1.64,5,5,0,0,0,.9.08,9.1,9.1,0,0,0,4.36-1.43,37.92,37.92,0,0,0,9-7.62c2.84-3.13,5.48-6.63,6.56-10.71a32,32,0,0,0,.69-8.25,50.7,50.7,0,0,0-.35-7C30,15.1,26.32,8.25,21.62,2.38A7.79,7.79,0,0,0,15.94,0"/>
+                  <path class="cls-2" d="M22.56,15.6,14.48,42.92a1.93,1.93,0,0,1-1.95,1.57,1.89,1.89,0,0,1-1.91-1.91,2.38,2.38,0,0,1,.15-.71l8-27.32a1.87,1.87,0,0,1,2-1.5A1.83,1.83,0,0,1,22.68,15a2.06,2.06,0,0,1-.11.64"/>
+                </g>
+              </g>
+            </svg>
+            <p class="text_menu">UBICACIÓN</p>
+          </div>
+          <br>
+          <div class="botonmenu" >
+            <svg class="svg_menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.43 57.54">
+              <defs>
+                <style>.cls-1{fill:rgba(194, 49, 108, 0.5);}.cls-2{fill:#3e3f3d;}</style>
+              </defs>
+              <title>Recurso 4</title>
+              <g id="Capa_2" data-name="Capa 2">
+                <g id="botones"><path class="cls-1" d="M15.94,0a6.89,6.89,0,0,0-4.58,1.6C8.64,4,5.32,6.1,4.62,9.69c-.65,3.3.25,6.67,1,9.94s1.32,6.48,1.76,9.76a11.42,11.42,0,0,1-.34,6C5.45,39.1.45,40.9,0,44.85A7.56,7.56,0,0,0,1.08,49a20.68,20.68,0,0,0,5.65,6.81,7.63,7.63,0,0,0,3.2,1.64,5,5,0,0,0,.9.08,9.1,9.1,0,0,0,4.36-1.43,37.92,37.92,0,0,0,9-7.62c2.84-3.13,5.48-6.63,6.56-10.71a32,32,0,0,0,.69-8.25,50.7,50.7,0,0,0-.35-7C30,15.1,26.32,8.25,21.62,2.38A7.79,7.79,0,0,0,15.94,0"/>
+                  <path class="cls-2" d="M22.56,15.6,14.48,42.92a1.93,1.93,0,0,1-1.95,1.57,1.89,1.89,0,0,1-1.91-1.91,2.38,2.38,0,0,1,.15-.71l8-27.32a1.87,1.87,0,0,1,2-1.5A1.83,1.83,0,0,1,22.68,15a2.06,2.06,0,0,1-.11.64"/>
+                </g>
+              </g>
+            </svg>
+            <p class="text_menu">IDIOMA</p>
+          </div>
+          <br>
+        </div>
+      </div>
+      </div>
+    </div>
+
+  <div id="botones_nuevos">
+    <div style="position: absolute;width: 30%;height: 40%;">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="/css/contenido/lineas.png">
+       <p class="text_menu">TEMPERATURA</p>
+    </div>
+    <div style="position: absolute;width: 30%;height: 40%;bottom: 10%;">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="/css/contenido/lineas.png">
+       <p class="text_menu">EVENTOS EXTREMOS</p>
+    </div>
+    <div style="position: absolute;width: 30%;top: 0%;left: 35%;height: 40%;">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="/css/contenido/lineas.png">
+       <p class="text_menu">VULNERABILIDAD GRAN CHACO</p>
+    </div>
+    <div style="position: absolute;width: 30%;bottom: 10%;/* top: 0%; */left: 35%;height: 40%;">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="/css/contenido/lineas.png">
+       <p class="text_menu" style="bottom: -10px;">VULNERABILIDAD CHACO PARAGUAYO</p>
+     </div>
+     <div style="position: absolute;width: 30%;bottom: 10%;/* top: 0%; */right: 0%;height: 40%;">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="/css/contenido/lineas.png">
+       <p class="text_menu">IDIOMA</p>
+     </div>
+      <div style="position: absolute;width: 30%;top: 0%;right: 0%;height: 40%;"onclick="boton_intro()">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="/css/contenido/lineas.png">
+       <p class="text_menu">UBICACIÓN</p>
+      </div>
+    </div>
+
+</body>
+</html>

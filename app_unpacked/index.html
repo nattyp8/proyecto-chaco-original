@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	   
+       <link type="text/css" href="css/main.css" rel="stylesheet" media="screen" />
+
+    </head>
+    <body>
+  <div id="contenido" class="contenido">
+    <div id="intro">
+      <img id="img_ant" src="" class="img_inicio">
+      <img id="img_front" src="" class="img_inicio">
+      <img id="img_fort" src="" class="img_inicio">
+      
+    </div>
+    <div id="mapa_1932" class="img_epoca">
+      <img src="css/mapas/mapa_1932.svg" id="1932" class="mapa">
+    </div>
+    <div id="mapa_1933" class="img_epoca">
+      <img src="css/mapas/mapa_1933.svg" id="1933" class="mapa">
+    </div>
+    <div id="mapa_1934" class="img_epoca">
+      <img src="css/mapas/mapa_1934.svg" id="1934" class="mapa">
+    </div>
+    <div id="mapa_1935" class="img_epoca">
+      <img src="css/mapas/mapa_1935.svg" id="1935" class="mapa">
+    </div>
+  </div>
+
+  <div class="menu">
+
+      <div id="texto" class="texto_info">
+          <div id="texto_intro" style="width: 100%; height: 100%; position: absolute;">
+            <img id="cab_intro" class="cab" src="css/contenido/gota.svg" >
+
+            <br>
+            <br>
+            <h3 style="top: 3%; position: absolute; width: 72%; left: 10%; font-size: larger;" data-translate="_antecedentes"></h3>
+            <br>
+            <p class="texto" style="position: absolute; width: 90%; top: 16%;" data-translate="_ant_texto"></p>
+            <br>
+            <br>
+            <div>
+            <div onclick="$('#contenido').fadeIn();$('#img_front').siblings().fadeOut();$('#img_front').fadeIn();$(this).css('opacity', '1'); $(this).siblings().css('opacity', '0.2')" style="position: absolute; height: 10%;top: 86%;" id="btn_front">
+              <img style="top: 25%; position: absolute; height: 48%;" src="css/contenido/lineas.png">
+              <p class="text_menu" style="font-size: larger;top: -9%;left: 41px;position: absolute;" data-translate="_btn_antecedentes">ANTECEDENTES Y RESOLUCIÓN</p>
+            </div> 
+
+            <div onclick="$('#contenido').fadeIn();$('#img_ant').siblings().fadeOut();$('#img_ant').fadeIn();$(this).css('opacity', '1'); $(this).siblings().css('opacity', '0.2')" style="position: absolute;width: 34%;height: 10%;top: 86%;left: 32%;" id="btn_ant">
+              <img style="top: 25%; position: absolute; height: 48%;" src="css/contenido/lineas.png">
+              <p class="text_menu" style="font-size: larger;top: -11%;left: 41px;position: absolute;" data-translate="_btn_avances">FRONTERAS DE AVANCES</p>
+            </div>
+
+            <div onclick="$('#contenido').fadeIn();$('#img_fort').siblings().fadeOut();$('#img_fort').fadeIn();$(this).css('opacity', '1'); $(this).siblings().css('opacity', '0.2')" style="position: absolute;height: 10%;top: 86%;width: 36%;left: 66%;" id="btn_fort">
+              <img style="top: 25%; position: absolute; height: 48%;" src="css/contenido/lineas.png">
+              <p class="text_menu" style="font-size: larger; top: -8%; left: 41px; position: absolute;" data-translate="_btn_fortines">FORTINES</p>
+            </div>
+          </div>
+          </div>
+          <div id="texto_1932" style="width:100%; height:100%; position: absolute">
+
+            <img id="cab_temp" class="cab" src="css/contenido/gota.svg" >
+            <h3 class="cab_text">1932</h3>
+            
+            <br>
+            <br>
+            <br>
+            <div id="todo_1932">
+              <p class="texto" id="1932_texto" style="position: absolute; width: 90%; top: 24%;" data-translate="_1932"></p>
+
+              <h3 class="texto" id="1932_fecha_abr" style="position: absolute; width: 90%; top: 20%;" data-translate="_1932_fecha_abr"></h3>
+              <p data-translate="_1932_abr" class="texto" id="25" style=" display: none; position: absolute; width: 90%; top: 30%;"></p>
+
+              <h3 class="texto" id="1932_fecha_jun" style="position: absolute; width: 90%; top: 20%;" data-translate="_1932_fecha_jun"></h3>
+              <p data-translate="_1932_jun" class="texto" id="15" style="position: absolute; width: 90%; top: 30%; display: none"></p>
+
+              <h3 class="texto" id="1932_fecha_julcar" style="position: absolute; width: 90%; top: 20%;" data-translate="_1932_fecha_julcar"></h3>
+              <p class="texto" id="16" style="position: absolute; width: 90%; top: 30%; display: none" data-translate="_1932_julcar"></p>
+
+              <h3 class="texto" id="1932_fecha_jultol" style="position: absolute; width: 90%; top: 20%;" data-translate="_1932_fecha_jultol"></h3>
+              <p data-translate="_1932_jultol" class="texto" id="27" style=" display: none; position: absolute; width: 90%; top: 30%;"></p>
+
+              <h3 class="texto" id="1932_fecha_sep" style="position: absolute; width: 90%; top: 20%;" data-translate="_1932_fecha_sep"></h3>
+              <p data-translate="_1932_sep" class="texto" id="sep" style="position: absolute; width: 90%; top: 30%; display: none"></p>
+
+              <h3 class="texto" id="1932_fecha_oct" style="position: absolute; width: 90%; top: 20%;" data-translate="_1932_fecha_oct"></h3>
+              <p data-translate="_1932_oct" class="texto" id="oct" style="position: absolute; width: 90%; top: 30%; display: none"></p>
+
+              <h3 class="texto" id="1932_fecha_nov" style="position: absolute; width: 90%; top: 20%;" data-translate="_1932_fecha_nov"></h3>
+              <p data-translate="_1932_nov" class="texto" id="nov" style="position: absolute; width: 90%; top: 30%; display: none"></p>
+
+              <h3 class="texto" id="1932_fecha_dic" style="position: absolute; width: 90%; top: 20%;" data-translate="_1932_fecha_dic"></h3>
+              <p data-translate="_1932_dic" class="texto" id="dic" style="position: absolute; width: 90%; top: 30%; display: none"></p>
+
+            </div>
+            <input type="range" min="0" max="8" value="0" step="1" class="slider_prueba" id="slider_32" oninput="barras_32()">
+            <div>
+              <hr class="hr2" style="top: 87%;left: 5.3%;">
+              <p style="position: absolute;top: 90%;left: 6%;" data-translate="_32_1"></p>
+              <hr class="hr2" style="top: 81%; left: 15.5%;">
+              <p style="position: absolute;top: 70%;left: 16%;" data-translate="_32_2"></p>
+              <hr class="hr2" style="top: 87%;left: 25.8%;">
+              <p style="position: absolute;top: 90%;left: 24%;" data-translate="_32_3"></p>
+              <hr class="hr2" style="top: 81%;left: 36.2%;">
+              <p style="position: absolute;top: 70%;left: 35%;" data-translate="_32_4"></p>
+              <hr class="hr2" style="top: 87%;left: 46.5%;">
+              <p style="position: absolute;top: 90%;left: 44%;" data-translate="_32_5"></p>
+              <hr class="hr2" style="top: 81%;left: 56.8%;">
+              <p style="position: absolute;top: 70%;left: 56%;" data-translate="_32_6"></p>
+              <hr class="hr2" style="top: 87%;left: 67.1%;">
+              <p style="position: absolute;top: 90%;left: 65%;" data-translate="_32_7"></p>
+              <hr class="hr2" style="top: 81%;left: 77.4%;">
+              <p style="position: absolute;top: 70%;left: 75%;" data-translate="_32_8"></p>
+            </div>
+          </div>            
+          <div id="texto_1933" style="width:100%; height:100%; position: absolute; display: none">
+            <img id="cab_1933" class="cab" src="css/contenido/gota.svg" >
+            <h3 class="cab_text">1933</h3>
+            <br>
+            <br>
+            <br>
+            <div>
+
+              <!-- mapa cronologico 1933 -->
+              <p class="texto" id="1933_texto" style="position: absolute; width: 90%; top: 30%;" data-translate="_1933">
+              </p>
+              <h3 class="texto" id="1933_fecha_ene" style="position: absolute; width: 90%; top: 20%;" data-translate="_1933_fecha_ene">
+              </h3>
+              <p class="texto" id="1933_enero" style="position: absolute; width: 90%; top: 30%;" data-translate="_1933_enero">
+              </p>
+              <h3 class="texto" id="1933_fecha_mar" style="position: absolute; width: 90%; top: 20%;" data-translate="_1933_fecha_mar">
+              </h3>
+              <p class="texto" id="1933_marzo" style="position: absolute; width: 90%; top: 30%;" data-translate="_1933_marzo">
+              </p>
+              <h3 data-translate="_1933_fecha_jun" class="texto" id="1933_fecha_jun" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1933_junio" style="position: absolute; width: 90%; top: 30%;" data-translate="_1933_junio">
+              </p>
+              <h3 data-translate="_1933_fecha_oct" class="texto" id="1933_fecha_oct" style="position: absolute; width: 90%; top: 20%;" >
+              </h3>
+              <p class="texto" id="1933_octubre" style="position: absolute; width: 90%; top: 30%;" data-translate="_1933_octubre">
+              </p>
+              <h3 class="texto" id="1933_fecha_dic" style="position: absolute; width: 90%; top: 20%;" data-translate="_1933_fecha_dic">
+              </h3>
+              <p class="texto" id="1933_diciembre" style="position: absolute; width: 90%; top: 30%;" data-translate="_1933_diciembre">
+              </p>
+              <h3 class="texto" id="1933_fecha_dicarm" style="position: absolute; width: 90%; top: 20%;" data-translate="_1933_fecha_dicarm">
+              </h3>
+              <p class="texto" id="1933_dic_arm" style="position: absolute; width: 90%; top: 30%;" data-translate="_1933_dic_arm">
+              </p>
+            </div>              
+            <input type="range" min="0" max="6" value="0" step="1" class="slider_prueba" id="slider_33" oninput="barras_33()">
+            <div>
+              <hr class="hr2" style="top: 87%;left: 8.7%;">
+              <p style="position: absolute;top: 90%;left: 9%;" data-translate="_33_1"></p>
+              <hr class="hr2" style="top: 81%;left: 22.5%;">
+              <p style="position: absolute;top: 70%;left: 22%;" data-translate="_33_2"></p>
+              <hr class="hr2" style="top: 87%;left: 36.2%;">
+
+              <h3 data-translate="_1934_fecha_ene" class="texto" id="1934_fecha_ene" style="position: absolute; width: 90%; top: 20%;"></h3>
+              <p class="texto" id="1934_enero" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_enero"></p>
+              <h3 data-translate="_1934_fecha_mar" class="texto" id="1934_fecha_mar" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1934_marzo" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_marzo">
+              </p>
+              <h3 data-translate="_1934_fecha_abr" class="texto" id="1934_fecha_abr" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1934_abril" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_abril">
+              </p>
+              <h3 data-translate="_1934_fecha_may" class="texto" id="1934_fecha_may" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1934_mayo" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_mayo">
+              </p>
+              <h3 data-translate="_1934_fecha_jul" class="texto" id="1934_fecha_jul" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1934_julio" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_julio">
+              </p>
+              <h3 data-translate="_1934_fecha_ago" class="texto" id="1934_fecha_ago" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1934_agosto" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_agosto">
+              </p>
+              <h3 data-translate="_1934_fecha_sep" class="texto" id="1934_fecha_sep" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1934_septiembre" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_septiembre">
+              </p>
+              <h3 data-translate="_1934_fecha_nov" class="texto" id="1934_fecha_nov" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1934_noviembre" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_noviembre">
+              </p>
+              <h3 data-translate="_1934_fecha_dic" class="texto" id="1934_fecha_dic" style="position: absolute; width: 90%; top: 20%;">
+              </h3>
+              <p class="texto" id="1934_diciembre" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1934_diciembre">
+              </p>
+            </div>               
+            <input type="range" min="0" max="9" value="0" step="1" class="slider_prueba" id="slider_34" oninput="barras_34()">
+            <div>
+              <hr class="hr2" style="top: 87%;left: 4.3%;">
+              <p style="position: absolute;top: 90%;left: 4%;" data-translate="_34_1">Enero</p>
+              <hr class="hr2" style="top: 81%;left: 13.4%;">
+              <p style="position: absolute;top: 70%;left: 13%;" data-translate="_34_2">Marzo</p>
+              <hr class="hr2" style="top: 87%;left: 22.5%;">
+              <p style="position: absolute;top: 90%;left: 23%;" data-translate="_34_3">Abril</p>
+              <hr class="hr2" style="top: 81%;left: 31.7%;">
+              <p style="position: absolute;top: 70%;left: 32%;" data-translate="_34_4">Mayo</p>
+              <hr class="hr2" style="top: 87%;left: 40.7%;">
+              <p style="position: absolute;top: 90%;left: 41%;" data-translate="_34_5">Julio</p>
+              <hr class="hr2" style="top: 81%;left: 49.8%;">
+              <p style="position: absolute;top: 70%;left: 49%;" data-translate="_34_6">Agosto</p>
+              <hr class="hr2" style="top: 87%;left: 59%;">
+              <p style="position: absolute;top: 90%;left: 56%;" data-translate="_34_7">Septiembre</p>
+              <hr class="hr2" style="top: 81%;left: 68.2%;">
+              <p style="position: absolute;top: 70%;left: 66%;" data-translate="_34_8">Noviembre</p>
+              <hr class="hr2" style="top: 87%;left: 77.4%;">
+              <p style="position: absolute;top: 90%;left: 76%;" data-translate="_34_9">Diciembre</p>
+            </div>
+          </div>
+          <div id="texto_1935" style="width:100%; height:100%; position: absolute; display: none">
+            <div id="cabe_1935">
+                <img id="cab_temp" class="cab" src="css/contenido/gota.svg" style="width: 187px; height: 102.625px;" >  
+                <h3 class="cab_text">1935</h3>
+            <br>
+            <br>
+            <br>
+            </div>
+            <div>
+              <p data-translate="_1935" class="texto" id="1935_texto" style="position: absolute; width: 90%; top: 30%;"></p>
+
+              <h3 class="texto" id="1935_fecha_feb" style="position: absolute; width: 90%; top: 20%;" data-translate="_1935_fecha_feb"></h3>
+              <p class="texto" id="35_feb" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1935_feb">
+              </p>
+
+              <h3 class="texto" id="1935_fecha_abr" style="position: absolute; width: 90%; top: 20%;" data-translate="_1935_fecha_abr"></h3>
+              <p class="texto" id="35_abr" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1935_abril">
+              </p>
+
+              <h3 class="texto" id="1935_fecha_junbat" style="position: absolute; width: 90%; top: 20%;" data-translate="_1935_fecha_junbat"></h3>
+              <p class="texto" id="35_jun_bat" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1935_junio_bat">
+              </p>
+
+              <h3 class="texto" id="1935_fecha_junhos" style="position: absolute; width: 90%; top: 20%;" data-translate="_1935_fecha_junhos"></h3>
+              <p class="texto" id="35_jun_hos" style=" display: none; position: absolute; width: 90%; top: 30%;" data-translate="_1935_junio_hos">
+              </p>
+            </div>
+              <input type="range" min="0" max="4" value="0" step="1" class="slider_prueba" id="slider_35" oninput="barras_35()">
+              <div>
+                  <hr class="hr2" style="top: 87%;left: 15.5%;">
+                  <p style="position: absolute;top: 90%;left: 15%;" data-translate="_35_1"></p>
+                  <hr class="hr2" style="top: 81%;left: 36.2%;">
+                  <p style="position: absolute;top: 70%;left: 36%;" data-translate="_35_2"></p>
+                  <hr class="hr2" style="top: 87%;left: 56.8%;">
+                  <p style="position: absolute;top: 90%;left: 54%;" data-translate="_35_3"></p>
+                  <hr class="hr2" style="top: 81%;left: 77.4%;">
+                  <p style="position: absolute;top: 70%;left: 76%;" data-translate="_35_4"></p>
+              </div>
+            </div>
+            <br>
+            <br>
+            <br>
+            <br>
+          </div>
+          
+
+  </div>
+
+  <div id="botones_nuevos">
+    <hr>
+    <div onclick="boton_1932()" style="position: absolute;width: 30%;height: 40%;" id="btn_1932">
+        <img style="top: 25%; position: absolute; height: 48%;" src="css/contenido/lineas.png">
+       <p class="text_menu">1932</p>
+    </div>
+    <div onclick="boton_1933()" id="btn_1933" style="position: absolute;width: 30%;height: 40%;bottom: 10%;">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="css/contenido/lineas.png">
+       <p class="text_menu">1933</p>
+    </div>
+    <div id="btn_1934" onclick="boton_1934()" style="position: absolute;width: 30%;top: 0%;left: 35%;height: 40%;">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="css/contenido/lineas.png">
+       <p class="text_menu">1934</p>
+    </div>
+    <div id="btn_1935" onclick="boton_1935()" style="position: absolute;width: 30%;bottom: 10%;/* top: 0%; */left: 35%;height: 40%;">
+        <img style="bottom: 25%; position: absolute;    height: 48%;" src="css/contenido/lineas.png">
+       <p class="text_menu" style="bottom: -5px;">1935</p>
+     </div>
+     <div id="idioma" onclick="idioma()" style="position: absolute;width: 30%;bottom: 10%;/* top: 0%; */right: 0%;height: 40%;">
+        <svg style="bottom: 8%; position: absolute;    height: 97%;"class="svg_menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.43 57.54">
+              <defs>
+                <style>.cls-1b{fill:rgb(45, 42, 38);}.cls-2{fill:white;}</style>
+              </defs>
+              <title>Recurso 4</title>
+              <g id="Capa_2" data-name="Capa 2">
+                <g id="botones">
+                  <path class="cls-1b" d="M15.94,0a6.89,6.89,0,0,0-4.58,1.6C8.64,4,5.32,6.1,4.62,9.69c-.65,3.3.25,6.67,1,9.94s1.32,6.48,1.76,9.76a11.42,11.42,0,0,1-.34,6C5.45,39.1.45,40.9,0,44.85A7.56,7.56,0,0,0,1.08,49a20.68,20.68,0,0,0,5.65,6.81,7.63,7.63,0,0,0,3.2,1.64,5,5,0,0,0,.9.08,9.1,9.1,0,0,0,4.36-1.43,37.92,37.92,0,0,0,9-7.62c2.84-3.13,5.48-6.63,6.56-10.71a32,32,0,0,0,.69-8.25,50.7,50.7,0,0,0-.35-7C30,15.1,26.32,8.25,21.62,2.38A7.79,7.79,0,0,0,15.94,0"/>
+                  
+                  <path class="cls-2" d="M22.56,15.6,14.48,42.92a1.93,1.93,0,0,1-1.95,1.57,1.89,1.89,0,0,1-1.91-1.91,2.38,2.38,0,0,1,.15-.71l8-27.32a1.87,1.87,0,0,1,2-1.5A1.83,1.83,0,0,1,22.68,15a2.06,2.06,0,0,1-.11.64"/>
+                </g>
+              </g>
+            </svg>
+       <p class="text_menu" id="texto_idioma" data-translate="_idioma">IDIOMA</p>
+     </div>
+      <div id="btn_inicio" style="position: absolute;width: 30%;top: 0%;right: 0%;height: 40%;"onclick="boton_intro()">
+          <svg style="bottom: 8%; position: absolute;    height: 97%;"class="svg_menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.43 57.54">
+            <defs>
+              <style>.cls-1{fill:rgb(45, 42, 38);}.cls-2{fill:white;}</style>
+            </defs>
+            <title>Recurso 4</title>
+              <g id="Capa_2" data-name="Capa 2">
+                <g id="botones">
+                  <path class="cls-1" d="M15.94,0a6.89,6.89,0,0,0-4.58,1.6C8.64,4,5.32,6.1,4.62,9.69c-.65,3.3.25,6.67,1,9.94s1.32,6.48,1.76,9.76a11.42,11.42,0,0,1-.34,6C5.45,39.1.45,40.9,0,44.85A7.56,7.56,0,0,0,1.08,49a20.68,20.68,0,0,0,5.65,6.81,7.63,7.63,0,0,0,3.2,1.64,5,5,0,0,0,.9.08,9.1,9.1,0,0,0,4.36-1.43,37.92,37.92,0,0,0,9-7.62c2.84-3.13,5.48-6.63,6.56-10.71a32,32,0,0,0,.69-8.25,50.7,50.7,0,0,0-.35-7C30,15.1,26.32,8.25,21.62,2.38A7.79,7.79,0,0,0,15.94,0"/>
+                  
+                  <path class="cls-2" d="M22.56,15.6,14.48,42.92a1.93,1.93,0,0,1-1.95,1.57,1.89,1.89,0,0,1-1.91-1.91,2.38,2.38,0,0,1,.15-.71l8-27.32a1.87,1.87,0,0,1,2-1.5A1.83,1.83,0,0,1,22.68,15a2.06,2.06,0,0,1-.11.64"/>
+                </g>
+              </g>
+          </svg>
+          <p class="text_menu" data-translate="_btn_intro">INICIO</p>
+      </div>
+  </div>
+  <div id="fundido" onclick="tactil()" style="position: absolute;">
+    <img src="css/contenido/img_inicio.svg" style="position: absolute;left: 30%;top: 10%;width: 40%;">
+    <div style="background-color: blue">
+      <div id="preloader">
+        <div id="loader" style="top:600px">
+        </div>
+      </div>
+    </div>
+  </div>  
+
+       <script type="text/javascript" src="js/jquery.js"></script>
+       <script type="text/javascript" src="js/funciones.js"></script>
+
+</body>
+</html>
+
+
